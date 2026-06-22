@@ -77,7 +77,7 @@ dataset.
 Single YOLO method:
 
 ~~~bash
-/home/dy/anaconda3/envs/depthanythingv3/bin/python \
+python \
   scripts/defect_detection/train/train_yolo.py \
   --model yolov8m.pt \
   --name welding_yolov8m_raw_e400 \
@@ -91,7 +91,7 @@ Single YOLO method:
 Evaluate all retained methods:
 
 ~~~bash
-/home/dy/anaconda3/envs/depthanythingv3/bin/python -B \
+python -B \
   scripts/defect_detection/test/benchmark_all.py \
   --methods all \
   --device 0 \
@@ -143,7 +143,7 @@ faster_rcnn_r50_fpn
 Evaluate selected methods:
 
 ~~~bash
-/home/dy/anaconda3/envs/depthanythingv3/bin/python -B \
+python -B \
   scripts/defect_detection/test/benchmark_all.py \
   --methods yolov8m,yolov8m_tta,yolov10m \
   --device 0
@@ -155,7 +155,7 @@ metrics, latency, throughput, parameter count, and peak CUDA memory.
 ### Single YOLO Checkpoint
 
 ~~~bash
-/home/dy/anaconda3/envs/depthanythingv3/bin/python \
+python \
   scripts/defect_detection/eval/evaluate_yolo.py \
   --checkpoint outputs/detection/welding_yolov8m_raw_e400/weights/best.pt \
   --split test --imgsz 640 --batch 64 --device 0
