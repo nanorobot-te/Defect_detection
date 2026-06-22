@@ -1,0 +1,5 @@
+/data/
+/.codex/
+/.claude/
+/outputs/detection/welding_faster_rcnn_r50_fpn_raw_e400/weights/best.pt
+/outputs/detection/welding_faster_rcnn_r50_fpn_raw_e400/weights/last.pt

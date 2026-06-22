@@ -1,0 +1,15 @@
+{
+  "precision": 0.6864287854265875,
+  "recall": 0.5914663689230505,
+  "map50": 0.5885728212997484,
+  "map50_95": 0.33054900392131387,
+  "fitness": 0.33054900392131387,
+  "speed_preprocess_ms": 4.308673851347841,
+  "speed_inference_ms": 10.764328270262332,
+  "speed_postprocess_ms": 0.19830779729090864,
+  "checkpoint": "/home/dy/Python_projects/Defect_detection/outputs/detection/welding_yolov8m_p2_img960_raw_e400/weights/best.pt",
+  "split": "test",
+  "imgsz": 960,
+  "batch": 16,
+  "tta": false
+}

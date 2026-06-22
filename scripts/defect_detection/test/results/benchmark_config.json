@@ -1,0 +1,43 @@
+{
+  "data_root": "/home/dy/Python_projects/Defect_detection/scripts/defect_detection/test/data",
+  "output_dir": "/home/dy/Python_projects/Defect_detection/scripts/defect_detection/test/results",
+  "device": "cuda:0",
+  "batch": 16,
+  "faster_batch": 4,
+  "confidence_threshold": 0.25,
+  "ap_confidence_floor": 0.001,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "half": true,
+  "timing_repeats": 3,
+  "num_images": 74,
+  "visualization_indices": [
+    5,
+    21,
+    37,
+    73,
+    4,
+    23,
+    53,
+    71,
+    0,
+    14,
+    26,
+    1
+  ],
+  "methods": [
+    "yolov8n",
+    "yolov8m",
+    "yolov8m_960",
+    "yolov8m_cbam_960",
+    "yolov8m_p2_960",
+    "yolov8m_strong_aug",
+    "yolov8m_tta",
+    "yolov9m",
+    "yolov10m",
+    "yolo11m",
+    "yolo12m",
+    "yolo26m",
+    "faster_rcnn_r50_fpn"
+  ]
+}

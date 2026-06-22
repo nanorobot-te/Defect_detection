@@ -1,0 +1,13 @@
+path: /home/dy/Python_projects/Defect_detection/data/The Welding Defect Dataset/The
+  Welding Defect Dataset
+train: /home/dy/Python_projects/Defect_detection/data/The Welding Defect Dataset/The
+  Welding Defect Dataset/train/images
+val: /home/dy/Python_projects/Defect_detection/data/The Welding Defect Dataset/The
+  Welding Defect Dataset/valid/images
+test: /home/dy/Python_projects/Defect_detection/data/The Welding Defect Dataset/The
+  Welding Defect Dataset/test/images
+nc: 3
+names:
+- Bad Weld
+- Good Weld
+- Defect
